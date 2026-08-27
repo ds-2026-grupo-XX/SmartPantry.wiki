@@ -34,4 +34,8 @@ Ventaja principal:
 
 Riesgo principal: 
 
-* El acoplamiento interno de código. Si no se respetan de manera estricta los límites y responsabilidades de cada capa, las reglas de negocio pueden terminar mezcladas con la infraestructura o la interfaz, perdiendo las ventajas del diseño modular.   
+* El acoplamiento interno de código. Si no se respetan de manera estricta los límites y responsabilidades de cada capa, las reglas de negocio pueden terminar mezcladas con la infraestructura o la interfaz, perdiendo las ventajas del diseño modular.  
+
+## Diagrama de componentes 
+
+<img width="2628" height="3179" alt="Diagrama de Componentes-2026-08-27-042603" src="https://github.com/user-attachments/assets/c5b6fdd0-51ca-4f23-a4e3-0ebfc0af9baf" />
