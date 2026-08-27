@@ -39,4 +39,5 @@ Riesgo principal:
 ## [Diagrama de componentes](https://mermaid.ai/app/projects/cd131e3e-3251-4552-aac6-0da2374e50b0/diagrams/56564f58-5a93-43bc-bad0-57ca3a1b48b9/version/v0.1/edit?fromOnboarding=true)
 
 
-<img width="2628" height="3179" alt="Diagrama de Componentes-2026-08-27-042603" src="https://github.com/user-attachments/assets/c5b6fdd0-51ca-4f23-a4e3-0ebfc0af9baf" />
+<img width="397" height="419" alt="image" src="https://github.com/user-attachments/assets/0035af44-e553-489a-a259-7ddfb547d9fa" />
+
