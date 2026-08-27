@@ -25,4 +25,13 @@ Para el desarrollo de este sistema se ha adoptado una arquitectura de monolito e
 
   * Domain: Representa el corazón del negocio; contiene el modelo conceptual puro junto con sus reglas y políticas de dominio. 
 
-  * EntityFrameworkCore: Resuelve la persistencia de los datos, gestionando el mapeo objeto-relacional y la comunicación con la base de datos.  
+  * EntityFrameworkCore: Resuelve la persistencia de los datos, gestionando el mapeo objeto-relacional y la comunicación con la base de datos. 
+
+## Análisis de Ventajas y Riesgos
+Ventaja principal:
+
+* La menor complejidad general para diseñar, desarrollar, probar y desplegar la aplicación a lo largo de la cursada, permitiendo que el equipo focalice sus esfuerzos en resolver el dominio del problema antes que en la infraestructura.  
+
+Riesgo principal: 
+
+* El acoplamiento interno de código. Si no se respetan de manera estricta los límites y responsabilidades de cada capa, las reglas de negocio pueden terminar mezcladas con la infraestructura o la interfaz, perdiendo las ventajas del diseño modular.   
