@@ -42,6 +42,8 @@ Riesgo principal:
  
 ## [Diagrama de componentes](https://mermaid.ai/app/projects/cd131e3e-3251-4552-aac6-0da2374e50b0/diagrams/56564f58-5a93-43bc-bad0-57ca3a1b48b9/version/v0.1/edit?fromOnboarding=true)
 
-
 <img width="397" height="419" alt="image" src="https://github.com/user-attachments/assets/0035af44-e553-489a-a259-7ddfb547d9fa" />
 
+## [Diagrama UML de despliegue](https://mermaid.ai/app/projects/cd131e3e-3251-4552-aac6-0da2374e50b0/diagrams/90fa2fe9-e880-4557-af7d-1508beb0e8a1/version/v0.1/edit?entryPoint=Share+invitation)
+
+<img width="738" height="647" alt="image" src="https://github.com/user-attachments/assets/61fdaeb4-bdf0-46a3-80c1-6498588b6ef6" />
