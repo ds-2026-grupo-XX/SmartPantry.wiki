@@ -36,6 +36,10 @@ Riesgo principal:
 
 * El acoplamiento interno de código. Si no se respetan de manera estricta los límites y responsabilidades de cada capa, las reglas de negocio pueden terminar mezcladas con la infraestructura o la interfaz, perdiendo las ventajas del diseño modular.  
 
+## [Diagrama UML de clases conceptual](https://mermaid.ai/d/b680eaac-31d0-438f-b26f-672d80a9a037)
+
+<img width="1364" height="864" alt="image" src="https://github.com/user-attachments/assets/851094df-cc27-4700-8384-7c130d4d085e" />
+ 
 ## [Diagrama de componentes](https://mermaid.ai/app/projects/cd131e3e-3251-4552-aac6-0da2374e50b0/diagrams/56564f58-5a93-43bc-bad0-57ca3a1b48b9/version/v0.1/edit?fromOnboarding=true)
 
 
