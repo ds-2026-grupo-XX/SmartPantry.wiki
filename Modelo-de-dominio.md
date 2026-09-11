@@ -1,4 +1,12 @@
--## [Diagrama UML de clases conceptual](https://mermaid.ai/d/b680eaac-31d0-438f-b26f-672d80a9a037)
+## Operaciones principales del sistema
+
+* Buscar un producto: Consultar el catálogo externo (Open Food Facts) por código de barras o texto para conocer su información nutricional y detalles.
+* Gestionar perfil y preferencias: Configurar los datos personales del usuario y administrar la lista de alérgenos o ingredientes a vigilar.  
+* Guardar producto y administrar despensa: Registrar un producto en la base de datos interna y agregarlo a la despensa personal indicando cantidad, unidad y fecha de vencimiento.  
+* Generar advertencias informativas: Contrastar automáticamente los alérgenos e ingredientes del producto con las preferencias configuradas por el usuario al consultar, guardar o agregar un ítem.  
+* Controlar vencimientos y consumo: Listar los ítems de la despensa próximos a vencer, actualizar cantidades, registrar notas privadas o marcar productos como consumidos.  
+
+## [Diagrama UML de clases conceptual](https://mermaid.ai/d/b680eaac-31d0-438f-b26f-672d80a9a037)
 
 <img width="1364" height="864" alt="image" src="https://github.com/user-attachments/assets/851094df-cc27-4700-8384-7c130d4d085e" />
 
