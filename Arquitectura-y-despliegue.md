@@ -35,11 +35,3 @@ Ventaja principal:
 Riesgo principal: 
 
 * El acoplamiento interno de código. Si no se respetan de manera estricta los límites y responsabilidades de cada capa, las reglas de negocio pueden terminar mezcladas con la infraestructura o la interfaz, perdiendo las ventajas del diseño modular.  
-
-## Operaciones principales del sistema
-
-* Buscar un producto: Consultar el catálogo externo (Open Food Facts) por código de barras o texto para conocer su información nutricional y detalles.
-* Gestionar perfil y preferencias: Configurar los datos personales del usuario y administrar la lista de alérgenos o ingredientes a vigilar.  
-* Guardar producto y administrar despensa: Registrar un producto en la base de datos interna y agregarlo a la despensa personal indicando cantidad, unidad y fecha de vencimiento.  
-* Generar advertencias informativas: Contrastar automáticamente los alérgenos e ingredientes del producto con las preferencias configuradas por el usuario al consultar, guardar o agregar un ítem.  
-* Controlar vencimientos y consumo: Listar los ítems de la despensa próximos a vencer, actualizar cantidades, registrar notas privadas o marcar productos como consumidos.  
